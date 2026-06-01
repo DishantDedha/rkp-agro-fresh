@@ -71,14 +71,16 @@ export default function Footer() {
                 <MapPin size={16} className="text-green-400 mt-0.5 shrink-0" />
                 <span>Gala no E716, Navi Mumbai – 400705, Maharashtra, India</span>
               </li>
-              <li className="flex items-center gap-3 text-sm">
-                <Phone size={16} className="text-green-400 shrink-0" />
-                <a
-                  href="tel:+918041012500"
-                  className="text-gray-400 hover:text-white transition-colors"
-                >
-                  +91-8041012500
-                </a>
+              <li className="flex items-start gap-3 text-sm">
+                <Phone size={16} className="text-green-400 shrink-0 mt-0.5" />
+                <div className="flex flex-col gap-1">
+                  <a href="tel:+919321606123" className="text-gray-400 hover:text-white transition-colors">
+                    +91-9321606123
+                  </a>
+                  <a href="tel:+918850577933" className="text-gray-400 hover:text-white transition-colors">
+                    +91-8850577933
+                  </a>
+                </div>
               </li>
               <li className="flex items-center gap-3 text-gray-400 text-sm">
                 <User size={16} className="text-green-400 shrink-0" />
@@ -88,7 +90,7 @@ export default function Footer() {
 
             <div className="mt-6">
               <a
-                href="tel:+918041012500"
+                href="tel:+919321606123"
                 className="inline-flex items-center gap-2 bg-green-700 hover:bg-green-600 text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-colors"
               >
                 <Phone size={14} />

@@ -11,8 +11,8 @@ const contactDetails = [
   {
     icon: Phone,
     label: 'Phone',
-    value: '+91-8041012500',
-    href: 'tel:+918041012500',
+    value: '+91-9321606123 / +91-8850577933',
+    href: 'tel:+919321606123',
   },
   {
     icon: MapPin,
@@ -109,13 +109,20 @@ export default function ContactPage() {
               </div>
 
               {/* Quick call CTA */}
-              <a
-                href="tel:+918041012500"
-                className="inline-flex items-center gap-3 bg-green-700 hover:bg-green-800 text-white px-7 py-4 rounded-full font-bold text-base transition-all shadow-lg w-full sm:w-auto justify-center sm:justify-start"
-              >
-                <Phone size={18} />
-                Call Now: +91-8041012500
-              </a>
+              <div className="flex flex-col sm:flex-row gap-3">
+                <a
+                  href="tel:+919321606123"
+                  className="inline-flex items-center justify-center gap-2 bg-green-700 hover:bg-green-800 text-white px-6 py-3.5 rounded-full font-bold text-sm transition-all shadow-lg"
+                >
+                  <Phone size={16} /> +91-9321606123
+                </a>
+                <a
+                  href="tel:+918850577933"
+                  className="inline-flex items-center justify-center gap-2 bg-green-700 hover:bg-green-800 text-white px-6 py-3.5 rounded-full font-bold text-sm transition-all shadow-lg"
+                >
+                  <Phone size={16} /> +91-8850577933
+                </a>
+              </div>
 
               {/* IndiaMART link */}
               <p className="mt-6 text-sm text-gray-400">
@@ -145,10 +152,10 @@ export default function ContactPage() {
                     Thank you for reaching out. Rakesh Kumar Patel will get back
                     to you shortly. For urgent enquiries, call{' '}
                     <a
-                      href="tel:+918041012500"
+                      href="tel:+919321606123"
                       className="text-green-700 font-semibold"
                     >
-                      +91-8041012500
+                      +91-9321606123
                     </a>
                     .
                   </p>

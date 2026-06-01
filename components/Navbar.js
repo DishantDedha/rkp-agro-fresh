@@ -68,11 +68,11 @@ export default function Navbar() {
 
           <div className="hidden lg:flex items-center gap-4">
             <a
-              href="tel:+918041012500"
+              href="tel:+919321606123"
               className="flex items-center gap-2 bg-green-700 hover:bg-green-800 text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all shadow-md"
             >
               <Phone size={14} />
-              +91-8041012500
+              +91-9321606123
             </a>
           </div>
 
@@ -103,11 +103,11 @@ export default function Navbar() {
               </Link>
             ))}
             <a
-              href="tel:+918041012500"
+              href="tel:+919321606123"
               className="flex items-center justify-center gap-2 mt-2 bg-green-700 text-white px-4 py-3 rounded-xl font-semibold text-sm"
             >
               <Phone size={16} />
-              +91-8041012500
+              +91-9321606123
             </a>
           </div>
         </div>

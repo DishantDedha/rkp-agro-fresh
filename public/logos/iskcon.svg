@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+  <rect width="200" height="80" rx="10" fill="#fff"/>
+  <rect x="0" y="0" width="200" height="80" rx="10" fill="#FF8C00" opacity="0.07"/>
+  <text x="100" y="38" font-family="Georgia,serif" font-weight="700" font-size="22" fill="#FF6600" text-anchor="middle" letter-spacing="3">ISKCON</text>
+  <rect x="45" y="44" width="110" height="1.5" fill="#FF6600" opacity="0.4"/>
+  <text x="100" y="58" font-family="Georgia,serif" font-size="8" fill="#FF6600" text-anchor="middle" letter-spacing="1">HARE KRISHNA MOVEMENT</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+  <rect width="200" height="80" rx="10" fill="#fff"/>
+  <rect x="0" y="0" width="200" height="80" rx="10" fill="#E31837" opacity="0.06"/>
+  <polygon points="100,10 104,22 116,22 107,30 110,42 100,35 90,42 93,30 84,22 96,22" fill="#E31837"/>
+  <text x="100" y="62" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="13" fill="#E31837" text-anchor="middle">Star Bazaar</text>
+</svg>

@@ -117,10 +117,10 @@ export default function AboutPage() {
             {/* Stats card */}
             <div className="grid grid-cols-2 gap-5">
               {[
-                { value: '4+', label: 'Major Platform Clients', bg: 'bg-green-50 border-green-100' },
-                { value: '11–25', label: 'Team Members', bg: 'bg-emerald-50 border-emerald-100' },
-                { value: '25+', label: 'Farmer Partners', bg: 'bg-lime-50 border-lime-100' },
-                { value: '100%', label: 'Fresh Produce Guarantee', bg: 'bg-teal-50 border-teal-100' },
+                { value: '15+', label: 'Major Clients', bg: 'bg-green-50 border-green-100' },
+                { value: '35+', label: 'Team Members', bg: 'bg-emerald-50 border-emerald-100' },
+                { value: '100%', label: 'On-Time Supply', bg: 'bg-lime-50 border-lime-100' },
+                { value: '100%', label: 'Best Quality', bg: 'bg-teal-50 border-teal-100' },
               ].map(({ value, label, bg }) => (
                 <div
                   key={label}

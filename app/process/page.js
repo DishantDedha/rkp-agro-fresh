@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import {
   ArrowRight,
   MapPin,
@@ -102,8 +103,27 @@ export default function ProcessPage() {
         </div>
       </section>
 
+      {/* ── Process Image ────────────────────────────────────────── */}
+      <section className="bg-white pt-16 pb-4">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative w-full rounded-2xl overflow-hidden shadow-lg border border-gray-100">
+            <Image
+              src="/process.PNG"
+              alt="RKP Agro Fresh supply chain process overview"
+              width={1200}
+              height={600}
+              className="w-full h-auto object-contain"
+              priority
+            />
+          </div>
+          <p className="mt-3 text-center text-xs text-gray-400">
+            Our end-to-end farm-to-market supply chain
+          </p>
+        </div>
+      </section>
+
       {/* ── Steps ────────────────────────────────────────────────── */}
-      <section className="bg-white py-20">
+      <section className="bg-white py-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="space-y-10">
             {steps.map(({ icon: Icon, step, title, desc, highlights }, i) => (
